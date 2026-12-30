@@ -63,7 +63,7 @@ We welcome:
 - 🧑‍💼 **Industry partners** seeking collaboration  
 - 🌍 **Researchers** interested in joint projects  
 
-📩 **Contact:** [a2ilab@phenikaa-uni.edu.vn](mailto:a2ilab@phenikaa-uni.edu.vn)  
+📩 **Contact:** [trang.maixuan@phenikaa-uni.edu.vn](mailto:trang.maixuan@phenikaa-uni.edu.vn)  
 🌐 **Website:** [https://a2i.phenikaa-uni.edu.vn](https://a2i.phenikaa-uni.edu.vn)
 
 
